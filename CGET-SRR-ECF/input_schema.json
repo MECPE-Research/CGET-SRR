@@ -1,0 +1,30 @@
+{
+  "ecf_files": [
+    "train.txt",
+    "valid.txt",
+    "test.txt",
+    "audio_embedding_6373.npy",
+    "video_embedding_4096.npy",
+    "video_id_mapping.npy"
+  ],
+  "bert_files": [
+    "config.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "pytorch_model.bin",
+    "model.safetensors",
+    "vocab.txt"
+  ],
+  "source_files": {
+    "source_train": "train.jsonl",
+    "source_valid": "valid.jsonl",
+    "cleaning_audit": "cleaning_audit.json"
+  },
+  "source_steps": 2400,
+  "source_batch_size": 4,
+  "source_cap": 96,
+  "evidence_dim": 128,
+  "target_epochs": 20,
+  "head_epochs": 20,
+  "target_batch_size": 4
+}
